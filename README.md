@@ -1,3 +1,5 @@
+![opengrant](assets/banner.svg)
+
 # opengrant
 
 Independent engineering on Solana, timechains and applied cryptography.
